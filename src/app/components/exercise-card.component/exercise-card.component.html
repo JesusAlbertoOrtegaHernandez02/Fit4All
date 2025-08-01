@@ -1,0 +1,8 @@
+<div class="exercise-card">
+  <img [src]="exercise.image_url || 'assets/default-exercise.jpg'" alt="Ejercicio" />
+  <div class="info">
+    <h3>{{ exercise.name }}</h3>
+    <p>Músculo: {{ exercise.muscle_group }}</p>
+    <p>Equipo: {{ exercise.equipment || 'Sin equipo' }}</p>
+  </div>
+</div>

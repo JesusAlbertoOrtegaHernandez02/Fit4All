@@ -1,0 +1,54 @@
+<main class="profile-container">
+  <div class="profile-card">
+    <!-- Avatar editable -->
+    <div class="avatar-section">
+      <img [src]="user.avatarUrl || 'assets/header/fit4all.png'" alt="Avatar" class="avatar" />
+      <label for="avatar-upload" class="avatar-upload-btn">Cambiar</label>
+      <input id="avatar-upload" type="file" (change)="onAvatarChange($event)" hidden />
+    </div>
+
+    <!-- Información editable -->
+    <form class="user-info-form" (ngSubmit)="onSaveProfile()">
+      <div class="input-group">
+        <input type="text" [(ngModel)]="user.firstName" name="firstName" placeholder="Nombre" required />
+      </div>
+
+      <div class="input-group">
+        <input type="text" [(ngModel)]="user.lastName" name="lastName" placeholder="Apellidos" required />
+      </div>
+
+      <div class="input-group">
+        <input type="email" [(ngModel)]="user.email" name="email" placeholder="Correo electrónico" required />
+      </div>
+
+      <div class="input-group">
+        <input type="number" [(ngModel)]="user.heightCm" name="height" placeholder="Altura (cm)" />
+      </div>
+
+      <div class="input-group">
+        <input type="number" [(ngModel)]="user.weightKg" name="weight" placeholder="Peso (kg)" />
+      </div>
+
+      <button type="submit" class="primary-button">Guardar cambios</button>
+      <button type="submit" class="secundary-button" (click)="logout()">Cerrar sesión</button>
+    </form>
+
+    <!-- Secciones de Rutinas / Dietas / Progreso -->
+    <div class="section-grid">
+      <div class="section-card" (click)="goTo('routines')">
+        <h3>Mis Rutinas</h3>
+        <p>{{ userStats.routines }}/5 disponibles</p>
+      </div>
+
+      <div class="section-card" (click)="goTo('diets')">
+        <h3>Mis Dietas</h3>
+        <p>{{ userStats.diets }}/5 disponibles</p>
+      </div>
+
+      <div class="section-card" (click)="goTo('progress')">
+        <h3>Mi Progreso</h3>
+        <p>{{ userStats.progress }}/5 disponibles</p>
+      </div>
+    </div>
+  </div>
+</main>

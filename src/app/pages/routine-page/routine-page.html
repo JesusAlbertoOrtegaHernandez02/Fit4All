@@ -1,0 +1,20 @@
+<main class="routine-page">
+  <h2>Mis Rutinas</h2>
+  <div class="routine-grid">
+    <app-routine-card *ngFor="let routine of routines" [routine]="routine"></app-routine-card>
+  </div>
+
+  <div class="actions">
+    <input [(ngModel)]="query" placeholder="Buscar ejercicios..." />
+    <button (click)="onSearch()">Buscar</button>
+    <button (click)="generateRoutineAI()">✨ Generar rutina con IA</button>
+  </div>
+
+  <h3>Ejercicios encontrados</h3>
+  <div class="exercise-grid">
+    <div class="exercise-card" *ngFor="let ex of exercises">
+      <img [src]="ex.image || 'assets/default-exercise.jpg'" />
+      <p>{{ ex.name }}</p>
+    </div>
+  </div>
+</main>

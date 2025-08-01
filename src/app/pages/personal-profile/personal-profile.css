@@ -1,0 +1,86 @@
+.profile-container {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.profile-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 600px;
+}
+
+.avatar-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-upload-btn {
+  display: block;
+  margin-top: 0.5rem;
+  color: #007bff;
+  cursor: pointer;
+}
+
+.user-info-form .input-group {
+  margin-bottom: 1rem;
+}
+
+.user-info-form input {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+.primary-button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #28a745;
+  color: #fff;
+  cursor: pointer;
+}
+
+.secundary-button{
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: red;
+  color: #fff;
+  cursor: pointer;
+}
+
+.section-grid {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.section-card {
+  flex: 1;
+  margin: 0 0.5rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.section-card:hover {
+  background: #e2e6ea;
+}

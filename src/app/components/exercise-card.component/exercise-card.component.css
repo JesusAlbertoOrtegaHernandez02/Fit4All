@@ -1,0 +1,37 @@
+.exercise-card {
+  display: flex;
+  gap: 12px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.exercise-card:hover {
+  background: #eef1f4;
+}
+
+.exercise-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.exercise-card .info {
+  flex: 1;
+}
+
+.exercise-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.exercise-card p {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #555;
+}

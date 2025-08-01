@@ -1,0 +1,23 @@
+<main class="home-container">
+
+  <section class="hero-carousel">
+    <div class="slide" *ngFor="let slide of slides; let i = index" [class.active]="i === currentSlide">
+      <video [src]="slide.video" autoplay muted loop playsinline></video>
+      <div class="slide-text">
+        <h1>{{ slide.title }}</h1>
+        <p>{{ slide.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="zigzag-section" *ngFor="let section of sections; let i = index" [class.reverse]="i % 2 !== 0">
+    <div class="video-wrapper">
+      <video [src]="section.videoUrl" autoplay muted loop playsinline></video>
+    </div>
+    <div class="text-wrapper">
+      <h2>{{ section.title }}</h2>
+      <p>{{ section.text }}</p>
+    </div>
+  </section>
+
+</main>
